@@ -1,14 +1,5 @@
 [
     {
-        "timestamp": "2026-03-18 10:38:45",
-        "indoor_temp": 21.5,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 3.0,
-        "indoor_prev_target_temp": 22,
-        "prev_fan_level": "medium_high",
-        "json_data": {}
-    },
-    {
         "timestamp": "2026-03-18 12:43:15",
         "indoor_temp": 21.562500000000014,
         "indoor_wanted_temp": 21.5,
@@ -14460,5 +14451,22 @@
                 "temperatureUnit": "C"
             }
         }
+    },
+    {
+        "timestamp": "2026-11-29 18:23:32",
+        "indoor_temp": 22.685,
+        "indoor_humidity": 34.1555,
+        "indoor_temp_min": 22.5,
+        "indoor_temp_max": 22.8,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -2.3,
+        "outdoor_forecast_temp": -1.625,
+        "indoor_prev_target_temp": 23,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 23.04337368536081,
+        "indoor_error": -1.1849999999999987,
+        "json_data": {}
     }
 ]
