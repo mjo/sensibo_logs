@@ -1,14 +1,5 @@
 [
     {
-        "timestamp": "2026-03-23 10:45:24",
-        "indoor_temp": 21.600000000000016,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 2.0,
-        "indoor_prev_target_temp": 21,
-        "prev_fan_level": "medium_high",
-        "json_data": {}
-    },
-    {
         "timestamp": "2026-03-23 12:45:33",
         "indoor_temp": 21.680000000000014,
         "indoor_wanted_temp": 21.5,
@@ -14947,6 +14938,23 @@
         "prev_on": true,
         "target_temp_float": 22.928749999999997,
         "indoor_error": -0.09500000000000242,
+        "json_data": {}
+    },
+    {
+        "timestamp": "2026-12-08 06:28:15",
+        "indoor_temp": 21.4725,
+        "indoor_humidity": 36.167,
+        "indoor_temp_min": 21.2,
+        "indoor_temp_max": 21.6,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -0.8,
+        "outdoor_forecast_temp": -1.7,
+        "indoor_prev_target_temp": 23,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 23.2690181732875,
+        "indoor_error": 0.027499999999999858,
         "json_data": {}
     }
 ]
