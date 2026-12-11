@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-03-25 03:24:16",
-        "indoor_temp": 20.513499999999993,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 0.6,
-        "indoor_prev_target_temp": 19,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 20,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-03-25 06:12:35",
         "indoor_temp": 21.04000000000001,
         "indoor_wanted_temp": 21.5,
@@ -15328,5 +15311,45 @@
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-11 23:27:22",
+        "indoor_temp": 22.69,
+        "indoor_humidity": 31.607499999999998,
+        "indoor_temp_min": 22.6,
+        "indoor_temp_max": 22.8,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -4.4,
+        "outdoor_forecast_temp": -4.9,
+        "indoor_prev_target_temp": 29,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 27.976221078683206,
+        "indoor_error": -1.1900000000000013,
+        "json_data": {
+            "acState": {
+                "on": true,
+                "mode": "Heat",
+                "fanLevel": "medium_high",
+                "targetTemperature": 28,
+                "temperatureUnit": "C"
+            }
+        },
+        "hours_since_last_run": 5.117,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": 0.16,
+        "outdoor_wind_speed": 3.2,
+        "outdoor_forecast_wind_speed": 3.025,
+        "feedforward_delta": 0.255,
+        "integral_delta": -1.142,
+        "heating_curve_target": 24.96,
+        "controller_offset": 3.016,
+        "integral_time_scale": 1.279,
+        "controller_base_target": 28.863,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "send_command"
     }
 ]
