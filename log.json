@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-03-24 20:52:02",
-        "indoor_temp": 22.58749999999999,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 2.0,
-        "indoor_prev_target_temp": 23,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 22,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-03-24 22:33:40",
         "indoor_temp": 22.1425,
         "indoor_wanted_temp": 21.5,
@@ -15271,5 +15254,43 @@
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-11 11:42:50",
+        "indoor_temp": 21.8875,
+        "indoor_humidity": 33.7545,
+        "indoor_temp_min": 21.8,
+        "indoor_temp_max": 21.9,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -5.1,
+        "outdoor_forecast_temp": -4.9125,
+        "indoor_prev_target_temp": 30,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 29.458079498438412,
+        "indoor_error": -0.3874999999999993,
+        "json_data": {
+            "acState": {
+                "on": true,
+                "mode": "Heat",
+                "fanLevel": "medium_high",
+                "targetTemperature": 29,
+                "temperatureUnit": "C"
+            }
+        },
+        "hours_since_last_run": 1.509,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": 0.046,
+        "feedforward_delta": -0.095,
+        "integral_delta": -0.11,
+        "heating_curve_target": 24.965,
+        "controller_offset": 4.493,
+        "integral_time_scale": 0.377,
+        "controller_base_target": 29.663,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "send_command"
     }
 ]
