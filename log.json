@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-03-27 16:43:47",
-        "indoor_temp": 21.87499999999999,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 2.2,
-        "indoor_prev_target_temp": 21,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 20,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-03-27 18:44:07",
         "indoor_temp": 21.327500000000008,
         "indoor_wanted_temp": 21.5,
@@ -16025,6 +16008,38 @@
         "controller_offset": 2.688,
         "integral_time_scale": 0.327,
         "controller_base_target": 28.475,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-15 09:08:31",
+        "indoor_temp": 21.8775,
+        "indoor_humidity": 27.794999999999998,
+        "indoor_temp_min": 21.6,
+        "indoor_temp_max": 22,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -7.0,
+        "outdoor_forecast_temp": -7.4125,
+        "indoor_prev_target_temp": 28,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 28.426845415853126,
+        "indoor_error": -0.3775000000000013,
+        "json_data": {},
+        "hours_since_last_run": 3.196,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.088,
+        "outdoor_wind_speed": 3.6,
+        "outdoor_forecast_wind_speed": 3.95,
+        "feedforward_delta": 0.33,
+        "integral_delta": -0.226,
+        "heating_curve_target": 25.965,
+        "controller_offset": 2.462,
+        "integral_time_scale": 0.799,
+        "controller_base_target": 28.323,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
