@@ -1,14 +1,5 @@
 [
     {
-        "timestamp": "2026-03-27 12:40:05",
-        "indoor_temp": 21.412499999999987,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 1.9,
-        "indoor_prev_target_temp": 21,
-        "prev_fan_level": "medium_high",
-        "json_data": {}
-    },
-    {
         "timestamp": "2026-03-27 14:43:51",
         "indoor_temp": 21.749999999999982,
         "indoor_wanted_temp": 21.5,
@@ -15971,6 +15962,46 @@
         "controller_offset": 3.513,
         "integral_time_scale": 1.527,
         "controller_base_target": 31,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "send_command"
+    },
+    {
+        "timestamp": "2026-12-15 04:38:08",
+        "indoor_temp": 22.2125,
+        "indoor_humidity": 27.934999999999995,
+        "indoor_temp_min": 22,
+        "indoor_temp_max": 22.4,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -5.8,
+        "outdoor_forecast_temp": -6.5625,
+        "indoor_prev_target_temp": 29,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 28.475151331533986,
+        "indoor_error": -0.7124999999999986,
+        "json_data": {
+            "acState": {
+                "on": true,
+                "mode": "Heat",
+                "fanLevel": "medium_high",
+                "targetTemperature": 28,
+                "temperatureUnit": "C"
+            }
+        },
+        "hours_since_last_run": 4.962,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.143,
+        "outdoor_wind_speed": 2.0,
+        "outdoor_forecast_wind_speed": 3.012,
+        "feedforward_delta": 0.025,
+        "integral_delta": -0.663,
+        "heating_curve_target": 25.625,
+        "controller_offset": 2.85,
+        "integral_time_scale": 1.241,
+        "controller_base_target": 29.113,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "send_command"
