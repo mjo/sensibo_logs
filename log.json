@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-03-28 16:25:33",
-        "indoor_temp": 21.854999999999997,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 3.6,
-        "indoor_prev_target_temp": 21,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 20,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-03-28 18:24:46",
         "indoor_temp": 21.290000000000013,
         "indoor_wanted_temp": 21.5,
@@ -16262,6 +16245,38 @@
         "controller_offset": 4.159,
         "integral_time_scale": 0.303,
         "controller_base_target": 27.935,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-16 10:55:23",
+        "indoor_temp": 22.009999999999998,
+        "indoor_humidity": 30.517500000000002,
+        "indoor_temp_min": 21.9,
+        "indoor_temp_max": 22.2,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -2.8,
+        "outdoor_forecast_temp": -1.3625,
+        "indoor_prev_target_temp": 28,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 27.659840210565903,
+        "indoor_error": -0.509999999999998,
+        "json_data": {},
+        "hours_since_last_run": 1.143,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": 0.319,
+        "outdoor_wind_speed": 2.5,
+        "outdoor_forecast_wind_speed": 3.138,
+        "feedforward_delta": -0.065,
+        "integral_delta": -0.109,
+        "heating_curve_target": 23.545,
+        "controller_offset": 4.115,
+        "integral_time_scale": 0.286,
+        "controller_base_target": 27.834,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
