@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-03-30 15:59:54",
-        "indoor_temp": 21.902499999999986,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 4.6,
-        "indoor_prev_target_temp": 22,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 21,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-03-30 17:56:49",
         "indoor_temp": 21.942499999999995,
         "indoor_wanted_temp": 21.5,
@@ -16713,6 +16696,46 @@
         "controller_offset": 0.463,
         "integral_time_scale": 0.847,
         "controller_base_target": 23.549,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "send_command"
+    },
+    {
+        "timestamp": "2026-12-18 17:58:16",
+        "indoor_temp": 21.69,
+        "indoor_humidity": 35.751999999999995,
+        "indoor_temp_min": 21.5,
+        "indoor_temp_max": 21.8,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -0.9,
+        "outdoor_forecast_temp": -0.35,
+        "indoor_prev_target_temp": 23,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 23.539685435908357,
+        "indoor_error": -0.19000000000000128,
+        "json_data": {
+            "acState": {
+                "on": true,
+                "mode": "Heat",
+                "fanLevel": "medium_high",
+                "targetTemperature": 24,
+                "temperatureUnit": "C"
+            }
+        },
+        "hours_since_last_run": 1.77,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": 0.04,
+        "outdoor_wind_speed": 4.0,
+        "outdoor_forecast_wind_speed": 4.15,
+        "feedforward_delta": 0.11,
+        "integral_delta": -0.063,
+        "heating_curve_target": 23.14,
+        "controller_offset": 0.4,
+        "integral_time_scale": 0.442,
+        "controller_base_target": 23.493,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "send_command"
