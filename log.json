@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-03-30 23:37:00",
-        "indoor_temp": 21.044999999999995,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 3.5,
-        "indoor_prev_target_temp": 20,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 21,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-03-31 01:27:06",
         "indoor_temp": 21.22749999999999,
         "indoor_wanted_temp": 21.5,
@@ -16782,6 +16765,38 @@
         "controller_offset": 0.125,
         "integral_time_scale": 0.661,
         "controller_base_target": 23.292,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-19 00:43:26",
+        "indoor_temp": 21.3825,
+        "indoor_humidity": 35.711,
+        "indoor_temp_min": 21.2,
+        "indoor_temp_max": 21.5,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 0.0,
+        "outdoor_forecast_temp": 0.46249999999999997,
+        "indoor_prev_target_temp": 23,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 23.160288886287606,
+        "indoor_error": 0.11749999999999972,
+        "json_data": {},
+        "hours_since_last_run": 1.943,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.257,
+        "outdoor_wind_speed": 4.6,
+        "outdoor_forecast_wind_speed": 4.35,
+        "feedforward_delta": -0.014,
+        "integral_delta": 0.114,
+        "heating_curve_target": 22.907,
+        "controller_offset": 0.253,
+        "integral_time_scale": 0.486,
+        "controller_base_target": 23.06,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
