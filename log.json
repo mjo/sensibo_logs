@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-01 19:44:58",
-        "indoor_temp": 21.87948717948717,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 2.8,
-        "indoor_prev_target_temp": 21,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 20,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-01 21:50:24",
         "indoor_temp": 21.487499999999994,
         "indoor_wanted_temp": 21.5,
@@ -17282,6 +17265,38 @@
         "controller_offset": 0.76,
         "integral_time_scale": 1.295,
         "controller_base_target": 23.588,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-21 19:01:39",
+        "indoor_temp": 21.545,
+        "indoor_humidity": 37.35025,
+        "indoor_temp_min": 21.4,
+        "indoor_temp_max": 21.6,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 1.0,
+        "outdoor_forecast_temp": 0.4875,
+        "indoor_prev_target_temp": 24,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 23.62323703352491,
+        "indoor_error": -0.045000000000001705,
+        "json_data": {},
+        "hours_since_last_run": 4.663,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": 0.01,
+        "outdoor_wind_speed": 2.7,
+        "outdoor_forecast_wind_speed": 1.887,
+        "feedforward_delta": 0.078,
+        "integral_delta": -0.039,
+        "heating_curve_target": 22.902,
+        "controller_offset": 0.721,
+        "integral_time_scale": 1.166,
+        "controller_base_target": 23.585,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
