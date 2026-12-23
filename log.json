@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-03 07:23:56",
-        "indoor_temp": 21.140000000000015,
-        "indoor_wanted_temp": 21.6525,
-        "outdoor_temp": -6.1,
-        "indoor_prev_target_temp": 22,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 23,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-03 09:59:15",
         "indoor_temp": 21.642500000000023,
         "indoor_wanted_temp": 21.59,
@@ -17650,6 +17633,38 @@
         "controller_offset": 1.683,
         "integral_time_scale": 1.168,
         "controller_base_target": 25.006,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-23 17:02:11",
+        "indoor_temp": 21.490000000000002,
+        "indoor_humidity": 37.3525,
+        "indoor_temp_min": 21.2,
+        "indoor_temp_max": 21.7,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -0.8,
+        "outdoor_forecast_temp": -0.3875,
+        "indoor_prev_target_temp": 25,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 24.913631178119672,
+        "indoor_error": 0.00999999999999801,
+        "json_data": {},
+        "hours_since_last_run": 3.188,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.053,
+        "outdoor_wind_speed": 3.5,
+        "outdoor_forecast_wind_speed": 3.087,
+        "feedforward_delta": -0.06,
+        "integral_delta": 0.016,
+        "heating_curve_target": 23.155,
+        "controller_offset": 1.759,
+        "integral_time_scale": 0.797,
+        "controller_base_target": 24.958,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
