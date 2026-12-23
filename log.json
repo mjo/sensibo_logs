@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-03 04:43:30",
-        "indoor_temp": 21.06,
-        "indoor_wanted_temp": 21.61,
-        "outdoor_temp": -4.4,
-        "indoor_prev_target_temp": 21,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 22,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-03 07:23:56",
         "indoor_temp": 21.140000000000015,
         "indoor_wanted_temp": 21.6525,
@@ -17635,6 +17618,38 @@
         "controller_offset": 1.821,
         "integral_time_scale": 1.35,
         "controller_base_target": 25.324,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-23 13:50:54",
+        "indoor_temp": 21.6575,
+        "indoor_humidity": 36.756,
+        "indoor_temp_min": 21.4,
+        "indoor_temp_max": 21.8,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -1.1,
+        "outdoor_forecast_temp": -0.6875,
+        "indoor_prev_target_temp": 25,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 24.95769195771134,
+        "indoor_error": -0.15749999999999886,
+        "json_data": {},
+        "hours_since_last_run": 4.672,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.025,
+        "outdoor_wind_speed": 3.7,
+        "outdoor_forecast_wind_speed": 3.675,
+        "feedforward_delta": 0.09,
+        "integral_delta": -0.138,
+        "heating_curve_target": 23.275,
+        "controller_offset": 1.683,
+        "integral_time_scale": 1.168,
+        "controller_base_target": 25.006,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
