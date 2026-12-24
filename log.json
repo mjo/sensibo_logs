@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-03 19:31:01",
-        "indoor_temp": 21.907499999999988,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 2.0,
-        "indoor_prev_target_temp": 21,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 20,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-03 21:36:25",
         "indoor_temp": 21.177500000000013,
         "indoor_wanted_temp": 21.525,
@@ -17764,6 +17747,38 @@
         "controller_offset": 1.373,
         "integral_time_scale": 0.558,
         "controller_base_target": 25.086,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-24 09:21:38",
+        "indoor_temp": 21.705000000000002,
+        "indoor_humidity": 34.8815,
+        "indoor_temp_min": 21.5,
+        "indoor_temp_max": 21.8,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": -3.4,
+        "outdoor_forecast_temp": -3.0875,
+        "indoor_prev_target_temp": 25,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 25.400075978709385,
+        "indoor_error": -0.20500000000000185,
+        "json_data": {},
+        "hours_since_last_run": 5.413,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.03,
+        "outdoor_wind_speed": 1.1,
+        "outdoor_forecast_wind_speed": 1.238,
+        "feedforward_delta": 0.44,
+        "integral_delta": -0.208,
+        "heating_curve_target": 24.235,
+        "controller_offset": 1.165,
+        "integral_time_scale": 1.353,
+        "controller_base_target": 25.168,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
