@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-05 07:31:26",
-        "indoor_temp": 21.100000000000016,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 0.1,
-        "indoor_prev_target_temp": 21,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 22,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-05 09:56:26",
         "indoor_temp": 21.334999999999994,
         "indoor_wanted_temp": 21.5,
@@ -18100,6 +18083,38 @@
         "controller_offset": 0.239,
         "integral_time_scale": 0.598,
         "controller_base_target": 23.182,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-26 09:12:44",
+        "indoor_temp": 21.7325,
+        "indoor_humidity": 39.38975,
+        "indoor_temp_min": 21.5,
+        "indoor_temp_max": 21.8,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 1.3,
+        "outdoor_forecast_temp": 1.2125,
+        "indoor_prev_target_temp": 23,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 22.761329947462556,
+        "indoor_error": -0.2325000000000017,
+        "json_data": {},
+        "hours_since_last_run": 5.402,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.025,
+        "outdoor_wind_speed": 4.0,
+        "outdoor_forecast_wind_speed": 3.812,
+        "feedforward_delta": 0.003,
+        "integral_delta": -0.236,
+        "heating_curve_target": 22.758,
+        "controller_offset": 0.004,
+        "integral_time_scale": 1.351,
+        "controller_base_target": 22.994,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
