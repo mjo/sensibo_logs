@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-06 19:37:44",
-        "indoor_temp": 21.019999999999996,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 4.0,
-        "indoor_prev_target_temp": 20,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 21,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-06 21:45:24",
         "indoor_temp": 21.490000000000002,
         "indoor_wanted_temp": 21.5,
@@ -18467,6 +18450,38 @@
         "controller_offset": 0.038,
         "integral_time_scale": 1.563,
         "controller_base_target": 22.801,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2026-12-28 15:43:02",
+        "indoor_temp": 21.3375,
+        "indoor_humidity": 38.0075,
+        "indoor_temp_min": 21.2,
+        "indoor_temp_max": 21.4,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 1.1,
+        "outdoor_forecast_temp": 1.1125,
+        "indoor_prev_target_temp": 23,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 23.28883690075219,
+        "indoor_error": 0.16250000000000142,
+        "json_data": {},
+        "hours_since_last_run": 5.729,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.028,
+        "outdoor_wind_speed": 4.0,
+        "outdoor_forecast_wind_speed": 3.925,
+        "feedforward_delta": -0.008,
+        "integral_delta": 0.466,
+        "heating_curve_target": 22.777,
+        "controller_offset": 0.511,
+        "integral_time_scale": 1.432,
+        "controller_base_target": 22.831,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
