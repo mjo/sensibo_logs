@@ -1,14 +1,5 @@
 [
     {
-        "timestamp": "2026-04-08 13:50:18",
-        "indoor_temp": 21.595000000000013,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 3.6,
-        "indoor_prev_target_temp": 22,
-        "prev_fan_level": "medium_high",
-        "json_data": {}
-    },
-    {
         "timestamp": "2026-04-08 16:03:54",
         "indoor_temp": 21.952499999999997,
         "indoor_wanted_temp": 21.5,
@@ -18888,6 +18879,46 @@
         "controller_offset": 0.698,
         "integral_time_scale": 0.483,
         "controller_base_target": 23.757,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "send_command"
+    },
+    {
+        "timestamp": "2026-12-30 22:15:21",
+        "indoor_temp": 21.6,
+        "indoor_humidity": 38.034499999999994,
+        "indoor_temp_min": 21.4,
+        "indoor_temp_max": 21.7,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 0.0,
+        "outdoor_forecast_temp": -0.3375,
+        "indoor_prev_target_temp": 31,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 23.833494539074373,
+        "indoor_error": -0.10000000000000142,
+        "json_data": {
+            "acState": {
+                "on": true,
+                "mode": "Heat",
+                "fanLevel": "medium_high",
+                "targetTemperature": 24,
+                "temperatureUnit": "C"
+            }
+        },
+        "hours_since_last_run": 2.912,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": 0.041,
+        "outdoor_wind_speed": 1.1,
+        "outdoor_forecast_wind_speed": 1.9,
+        "feedforward_delta": 0.075,
+        "integral_delta": -0.0,
+        "heating_curve_target": 23.135,
+        "controller_offset": 0.698,
+        "integral_time_scale": 0.0,
+        "controller_base_target": 23.758,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "send_command"
