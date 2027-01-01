@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-10 01:33:32",
-        "indoor_temp": 21.865000000000002,
-        "indoor_wanted_temp": 21.5475,
-        "outdoor_temp": -1.9,
-        "indoor_prev_target_temp": 20,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 19,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-10 04:49:01",
         "indoor_temp": 20.401999999999994,
         "indoor_wanted_temp": 21.585,
@@ -19263,6 +19246,38 @@
         "controller_offset": 1.32,
         "integral_time_scale": 0.772,
         "controller_base_target": 24.473,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2027-01-02 00:25:55",
+        "indoor_temp": 21.935,
+        "indoor_humidity": 39.22375,
+        "indoor_temp_min": 21.8,
+        "indoor_temp_max": 22.1,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 0.2,
+        "outdoor_forecast_temp": 0.2875,
+        "indoor_prev_target_temp": 24,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 24.140185554381272,
+        "indoor_error": -0.4349999999999987,
+        "json_data": {},
+        "hours_since_last_run": 1.562,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": 0.048,
+        "outdoor_wind_speed": 1.3,
+        "outdoor_forecast_wind_speed": 1.863,
+        "feedforward_delta": -0.005,
+        "integral_delta": -0.127,
+        "heating_curve_target": 22.942,
+        "controller_offset": 1.198,
+        "integral_time_scale": 0.39,
+        "controller_base_target": 24.273,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
