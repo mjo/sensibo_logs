@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-09 23:41:29",
-        "indoor_temp": 22.532500000000002,
-        "indoor_wanted_temp": 21.55,
-        "outdoor_temp": -2.0,
-        "indoor_prev_target_temp": 21,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 20,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-10 01:33:32",
         "indoor_temp": 21.865000000000002,
         "indoor_wanted_temp": 21.5475,
@@ -19251,5 +19234,37 @@
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "send_command"
+    },
+    {
+        "timestamp": "2027-01-01 22:52:12",
+        "indoor_temp": 21.86,
+        "indoor_humidity": 37.9615,
+        "indoor_temp_min": 21.6,
+        "indoor_temp_max": 22.1,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 0.2,
+        "outdoor_forecast_temp": 0.23750000000000002,
+        "indoor_prev_target_temp": 24,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 24.272553021007834,
+        "indoor_error": -0.35999999999999943,
+        "json_data": {},
+        "hours_since_last_run": 3.087,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.027,
+        "outdoor_wind_speed": 1.6,
+        "outdoor_forecast_wind_speed": 1.55,
+        "feedforward_delta": 0.008,
+        "integral_delta": -0.208,
+        "heating_curve_target": 22.953,
+        "controller_offset": 1.32,
+        "integral_time_scale": 0.772,
+        "controller_base_target": 24.473,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
     }
 ]
