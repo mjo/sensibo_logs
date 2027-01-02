@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-10 07:40:57",
-        "indoor_temp": 20.425749999999994,
-        "indoor_wanted_temp": 21.6175,
-        "outdoor_temp": -4.7,
-        "indoor_prev_target_temp": 20,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 21,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-10 10:17:08",
         "indoor_temp": 20.897499999999987,
         "indoor_wanted_temp": 21.5,
@@ -19293,6 +19276,38 @@
         "controller_offset": 1.15,
         "integral_time_scale": 0.556,
         "controller_base_target": 24.14,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2027-01-02 04:14:05",
+        "indoor_temp": 21.7875,
+        "indoor_humidity": 38.825,
+        "indoor_temp_min": 21.6,
+        "indoor_temp_max": 21.9,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 0.2,
+        "outdoor_forecast_temp": 0.5,
+        "indoor_prev_target_temp": 24,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 23.974422433280623,
+        "indoor_error": -0.2875000000000014,
+        "json_data": {},
+        "hours_since_last_run": 1.579,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": 0.092,
+        "outdoor_wind_speed": 1.6,
+        "outdoor_forecast_wind_speed": 3.188,
+        "feedforward_delta": -0.01,
+        "integral_delta": -0.085,
+        "heating_curve_target": 22.9,
+        "controller_offset": 1.074,
+        "integral_time_scale": 0.395,
+        "controller_base_target": 24.07,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
