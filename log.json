@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-10 15:51:57",
-        "indoor_temp": 21.919999999999995,
-        "indoor_wanted_temp": 21.5,
-        "outdoor_temp": 7.3,
-        "indoor_prev_target_temp": 22,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 21,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-10 17:42:43",
         "indoor_temp": 21.612500000000004,
         "indoor_wanted_temp": 21.5,
@@ -19369,6 +19352,38 @@
         "controller_offset": 0.825,
         "integral_time_scale": 0.738,
         "controller_base_target": 23.742,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2027-01-02 18:40:23",
+        "indoor_temp": 21.5775,
+        "indoor_humidity": 38.436,
+        "indoor_temp_min": 21.3,
+        "indoor_temp_max": 21.8,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 0.9,
+        "outdoor_forecast_temp": 0.5375,
+        "indoor_prev_target_temp": 24,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 23.688887124532055,
+        "indoor_error": -0.07750000000000057,
+        "json_data": {},
+        "hours_since_last_run": 1.946,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.044,
+        "outdoor_wind_speed": 3.8,
+        "outdoor_forecast_wind_speed": 3.275,
+        "feedforward_delta": 0.025,
+        "integral_delta": -0.028,
+        "heating_curve_target": 22.892,
+        "controller_offset": 0.796,
+        "integral_time_scale": 0.486,
+        "controller_base_target": 23.692,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
