@@ -1,22 +1,5 @@
 [
     {
-        "timestamp": "2026-04-10 04:49:01",
-        "indoor_temp": 20.401999999999994,
-        "indoor_wanted_temp": 21.585,
-        "outdoor_temp": -3.4,
-        "indoor_prev_target_temp": 19,
-        "prev_fan_level": "medium_high",
-        "json_data": {
-            "acState": {
-                "on": true,
-                "mode": "Heat",
-                "fanLevel": "medium_high",
-                "targetTemperature": 20,
-                "temperatureUnit": "C"
-            }
-        }
-    },
-    {
         "timestamp": "2026-04-10 07:40:57",
         "indoor_temp": 20.425749999999994,
         "indoor_wanted_temp": 21.6175,
@@ -19278,6 +19261,38 @@
         "controller_offset": 1.198,
         "integral_time_scale": 0.39,
         "controller_base_target": 24.273,
+        "clamp_delta": 0.0,
+        "manual_cut_adopted": false,
+        "control_decision": "unchanged"
+    },
+    {
+        "timestamp": "2027-01-02 02:39:21",
+        "indoor_temp": 21.642500000000002,
+        "indoor_humidity": 40.1115,
+        "indoor_temp_min": 21.5,
+        "indoor_temp_max": 21.7,
+        "indoor_wanted_temp": 21.5,
+        "outdoor_temp": 0.2,
+        "outdoor_forecast_temp": 0.4,
+        "indoor_prev_target_temp": 24,
+        "prev_fan_level": "medium_high",
+        "prev_mode": "heat",
+        "prev_on": true,
+        "target_temp_float": 24.069517027726587,
+        "indoor_error": -0.14250000000000185,
+        "json_data": {},
+        "hours_since_last_run": 2.224,
+        "state_reset": false,
+        "state_reset_reason": null,
+        "indoor_temp_trend": -0.132,
+        "outdoor_wind_speed": 1.4,
+        "outdoor_forecast_wind_speed": 2.55,
+        "feedforward_delta": -0.011,
+        "integral_delta": -0.059,
+        "heating_curve_target": 22.92,
+        "controller_offset": 1.15,
+        "integral_time_scale": 0.556,
+        "controller_base_target": 24.14,
         "clamp_delta": 0.0,
         "manual_cut_adopted": false,
         "control_decision": "unchanged"
